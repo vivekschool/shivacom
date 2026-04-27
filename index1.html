@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiva Communication</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid #ff3c5f;
+    margin-right: 10px;
+}
+
+.logo h3 {
+    color: #ff3c5f;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    padding: 8px 18px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #ff3c5f, #ff6a00);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: scale(1.1);
+}
+
+.about {
+    padding: 20px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #ff3c5f;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.hero h1 {
+    font-size: 26px;
+    color: #ff3c5f;
+}
+
+.hero p {
+    color: #ccc;
+}
+
+/* BUTTON SECTION */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+/* BUTTON STYLE */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+.btn i {
+    font-size: 18px;
+}
+
+/* HOVER EFFECT */
+.btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    background: linear-gradient(45deg, #ff3c5f, #ff6a00);
+}
+
+/* FOOTER */
+.footer {
+    padding: 20px;
+    margin-top: 30px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+}
+
+.footer h3 {
+    color: #ff3c5f;
+}
+
+/* MAP */
+.map iframe {
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media(min-width:768px){
+    .buttons {
+        width: 400px;
+        margin: auto;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">
+        <img src="12.jpg">
+        <h3>Shiva Communication</h3>
+    </div>
+    <button onclick="openForm()" class="login-btn">Register</button>
+
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>📱 Welcome to Shiva Communication</h1>
+    <p>Best Mobile Shop in Loni</p>
+</div>
+
+<div class="about">
+    <h2>✨ Why Choose Shiva Communication?</h2>
+
+    <p>
+        Shiva Communication Loni ka ek trusted aur fast-growing mobile shop hai, jahan aapko milte hain 
+        latest smartphones, accessories aur best deals — sab ek hi jagah par.
+    </p>
+
+    <p>
+        Yahan par har customer ko diya jata hai personal attention, genuine products aur affordable pricing. 
+        Chahe aapko naya phone lena ho, repair karwana ho ya latest offers ka benefit uthana ho — 
+        Shiva Communication aapka perfect destination hai.
+    </p>
+
+    <p style="color:#ff3c5f; font-weight:bold;">
+        🎁 Special Offer: Aaj hi register karein aur paaye exclusive discount aur gifts!
+    </p>
+</div>
+
+<!-- BUTTONS -->
+<div class="buttons">
+
+    <a href="https://www.instagram.com/shivacomlonigzb" class="btn">
+        <i class="fab fa-instagram"></i> Instagram
+    </a>
+
+    <a href="https://www.youtube.com/@kulwantsharma1982" class="btn">
+        <i class="fab fa-youtube"></i> YouTube
+    </a>
+
+    <a href="https://www.facebook.com/shivacomloni" class="btn">
+        <i class="fab fa-facebook"></i> Facebook
+    </a>
+
+    <a href="tel:9718181824" class="btn">
+        <i class="fas fa-phone"></i> Call Now
+    </a>
+
+    <a href="https://wa.me/919718181824" class="btn">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <h3>📍 Our Location</h3>
+
+    <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15021.707019979665!2d77.28429997953424!3d28.733182176573486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cf9529c962d7b%3A0x5874dd902985c4e0!2sShiva%20Communication!5e0!3m2!1sen!2sin!4v1777291583662!5m2!1sen!2sin"></iframe>
+    </div>
+
+    <p style="margin-top:10px; color:#aaa;">© 2026 Shiva Communication</p>
+</div>
+
+<div id="formPopup" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:999;">
+  
+    <!-- CLOSE BUTTON -->
+  <button onclick="closeForm()" 
+    style="position:absolute; top:20px; right:20px; background:red; color:white; border:none; padding:10px; border-radius:50%; cursor:pointer;">
+    ❌
+  </button>
+
+   <!-- GOOGLE FORM -->
+  <iframe src="https://forms.gle/SN4Ln3gMo7hqhKVX7" style="width:90%; height:90%; margin:5%; border-radius:10px;"></iframe>
+
+</div>
+
+<script>
+function openForm(){
+    document.getElementById("formPopup").style.display = "block";
+}
+</script>
+
+<script>
+function openForm(){
+    document.getElementById("formPopup").style.display = "block";
+}
+function closeForm(){
+    document.getElementById("formPopup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
